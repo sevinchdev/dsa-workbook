@@ -6,7 +6,7 @@ Aimed to solve 200+ LeetCode problems by end of 2025
 This repository contains my Python solutions to LeetCode problems, organized by topic.
 
 📈 Progress:  
-- 🟢 Easy: 1 
+- 🟢 Easy: 3 
 - 🟡 Medium: 0  
 - 🔴 Hard: 0 
 - ✅ Total Solved: 
